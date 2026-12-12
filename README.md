@@ -124,10 +124,12 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/ayushtripathi15567/Leetcode-Daily-POTD/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
+| [3983-subsequence-after-one-replacement](https://github.com/ayushtripathi15567/Leetcode-Daily-POTD/tree/master/3983-subsequence-after-one-replacement) |
 ## String
 |  |
 | ------- |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/ayushtripathi15567/Leetcode-Daily-POTD/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
+| [3983-subsequence-after-one-replacement](https://github.com/ayushtripathi15567/Leetcode-Daily-POTD/tree/master/3983-subsequence-after-one-replacement) |
 ## Design
 |  |
 | ------- |
