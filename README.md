@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1267-count-servers-that-communicate](https://github.com/ayushtripathi15567/Leetcode-Daily-POTD/tree/master/1267-count-servers-that-communicate) |
 | [1352-product-of-the-last-k-numbers](https://github.com/ayushtripathi15567/Leetcode-Daily-POTD/tree/master/1352-product-of-the-last-k-numbers) |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/ayushtripathi15567/Leetcode-Daily-POTD/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
+| [1992-find-all-groups-of-farmland](https://github.com/ayushtripathi15567/Leetcode-Daily-POTD/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/ayushtripathi15567/Leetcode-Daily-POTD/tree/master/2097-valid-arrangement-of-pairs) |
 | [3020-find-the-maximum-number-of-elements-in-subset](https://github.com/ayushtripathi15567/Leetcode-Daily-POTD/tree/master/3020-find-the-maximum-number-of-elements-in-subset) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/ayushtripathi15567/Leetcode-Daily-POTD/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -100,12 +101,14 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/ayushtripathi15567/Leetcode-Daily-POTD/tree/master/1267-count-servers-that-communicate) |
+| [1992-find-all-groups-of-farmland](https://github.com/ayushtripathi15567/Leetcode-Daily-POTD/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/ayushtripathi15567/Leetcode-Daily-POTD/tree/master/2097-valid-arrangement-of-pairs) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/ayushtripathi15567/Leetcode-Daily-POTD/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/ayushtripathi15567/Leetcode-Daily-POTD/tree/master/1267-count-servers-that-communicate) |
+| [1992-find-all-groups-of-farmland](https://github.com/ayushtripathi15567/Leetcode-Daily-POTD/tree/master/1992-find-all-groups-of-farmland) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/ayushtripathi15567/Leetcode-Daily-POTD/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 ## Union-Find
 |  |
@@ -120,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/ayushtripathi15567/Leetcode-Daily-POTD/tree/master/1267-count-servers-that-communicate) |
+| [1992-find-all-groups-of-farmland](https://github.com/ayushtripathi15567/Leetcode-Daily-POTD/tree/master/1992-find-all-groups-of-farmland) |
 ## Two Pointers
 |  |
 | ------- |
