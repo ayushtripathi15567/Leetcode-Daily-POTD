@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Math
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/ayushtripathi15567/Leetcode-Daily-POTD/tree/master/0672-bulb-switcher-ii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/ayushtripathi15567/Leetcode-Daily-POTD/tree/master/1352-product-of-the-last-k-numbers) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/ayushtripathi15567/Leetcode-Daily-POTD/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 | [3700-number-of-zigzag-arrays-ii](https://github.com/ayushtripathi15567/Leetcode-Daily-POTD/tree/master/3700-number-of-zigzag-arrays-ii) |
@@ -100,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/ayushtripathi15567/Leetcode-Daily-POTD/tree/master/0672-bulb-switcher-ii) |
 | [1267-count-servers-that-communicate](https://github.com/ayushtripathi15567/Leetcode-Daily-POTD/tree/master/1267-count-servers-that-communicate) |
 | [1992-find-all-groups-of-farmland](https://github.com/ayushtripathi15567/Leetcode-Daily-POTD/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/ayushtripathi15567/Leetcode-Daily-POTD/tree/master/2097-valid-arrangement-of-pairs) |
@@ -107,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/ayushtripathi15567/Leetcode-Daily-POTD/tree/master/0672-bulb-switcher-ii) |
 | [1267-count-servers-that-communicate](https://github.com/ayushtripathi15567/Leetcode-Daily-POTD/tree/master/1267-count-servers-that-communicate) |
 | [1992-find-all-groups-of-farmland](https://github.com/ayushtripathi15567/Leetcode-Daily-POTD/tree/master/1992-find-all-groups-of-farmland) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/ayushtripathi15567/Leetcode-Daily-POTD/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
@@ -154,4 +157,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/ayushtripathi15567/Leetcode-Daily-POTD/tree/master/2097-valid-arrangement-of-pairs) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/ayushtripathi15567/Leetcode-Daily-POTD/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
