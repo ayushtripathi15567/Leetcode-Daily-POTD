@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/ayushtripathi15567/Leetcode-Daily-POTD/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/ayushtripathi15567/Leetcode-Daily-POTD/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/ayushtripathi15567/Leetcode-Daily-POTD/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/ayushtripathi15567/Leetcode-Daily-POTD/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3620-network-recovery-pathways](https://github.com/ayushtripathi15567/Leetcode-Daily-POTD/tree/master/3620-network-recovery-pathways) |
 | [3700-number-of-zigzag-arrays-ii](https://github.com/ayushtripathi15567/Leetcode-Daily-POTD/tree/master/3700-number-of-zigzag-arrays-ii) |
 ## Array
@@ -31,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/ayushtripathi15567/Leetcode-Daily-POTD/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/ayushtripathi15567/Leetcode-Daily-POTD/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/ayushtripathi15567/Leetcode-Daily-POTD/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/ayushtripathi15567/Leetcode-Daily-POTD/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3620-network-recovery-pathways](https://github.com/ayushtripathi15567/Leetcode-Daily-POTD/tree/master/3620-network-recovery-pathways) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ayushtripathi15567/Leetcode-Daily-POTD/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/ayushtripathi15567/Leetcode-Daily-POTD/tree/master/3737-count-subarrays-with-majority-element-i) |
@@ -85,10 +87,12 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/ayushtripathi15567/Leetcode-Daily-POTD/tree/master/2097-valid-arrangement-of-pairs) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/ayushtripathi15567/Leetcode-Daily-POTD/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/ayushtripathi15567/Leetcode-Daily-POTD/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3620-network-recovery-pathways](https://github.com/ayushtripathi15567/Leetcode-Daily-POTD/tree/master/3620-network-recovery-pathways) |
 ## Topological Sort
 |  |
 | ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/ayushtripathi15567/Leetcode-Daily-POTD/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3620-network-recovery-pathways](https://github.com/ayushtripathi15567/Leetcode-Daily-POTD/tree/master/3620-network-recovery-pathways) |
 ## Heap (Priority Queue)
 |  |
@@ -161,4 +165,9 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/ayushtripathi15567/Leetcode-Daily-POTD/tree/master/0672-bulb-switcher-ii) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/ayushtripathi15567/Leetcode-Daily-POTD/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/ayushtripathi15567/Leetcode-Daily-POTD/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
