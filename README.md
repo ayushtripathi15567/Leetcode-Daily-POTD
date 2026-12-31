@@ -85,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Graph Theory
 |  |
 | ------- |
+| [1791-find-center-of-star-graph](https://github.com/ayushtripathi15567/Leetcode-Daily-POTD/tree/master/1791-find-center-of-star-graph) |
 | [2097-valid-arrangement-of-pairs](https://github.com/ayushtripathi15567/Leetcode-Daily-POTD/tree/master/2097-valid-arrangement-of-pairs) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/ayushtripathi15567/Leetcode-Daily-POTD/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/ayushtripathi15567/Leetcode-Daily-POTD/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
