@@ -81,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/ayushtripathi15567/Leetcode-Daily-POTD/tree/master/0278-first-bad-version) |
 | [3620-network-recovery-pathways](https://github.com/ayushtripathi15567/Leetcode-Daily-POTD/tree/master/3620-network-recovery-pathways) |
 ## Graph Theory
 |  |
@@ -171,4 +172,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/ayushtripathi15567/Leetcode-Daily-POTD/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/ayushtripathi15567/Leetcode-Daily-POTD/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
